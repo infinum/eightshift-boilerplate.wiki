@@ -5,7 +5,7 @@ The intended usage of this boilerplate is to introduce modern front-end developm
 
 ### Table of Contents
 
-* [Setup]()
+* [Setup](https://github.com/infinum/wp-boilerplate/wiki/Setup)
 * [Asset management]()
   * [Adding additional fonts]()
   * [Adding icons]()
