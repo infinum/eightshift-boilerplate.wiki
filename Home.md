@@ -14,7 +14,6 @@ The intended usage of this boilerplate is to introduce modern front-end developm
 
 * [Setup](https://github.com/infinum/wp-boilerplate/wiki/Setup)
 * [Development](https://github.com/infinum/wp-boilerplate/wiki/Development)
-* [Asset management]()
-  * [Adding additional fonts]()
-  * [Adding icons]()
-  * [Adding images]()
+* [Asset management](https://github.com/infinum/wp-boilerplate/wiki/Asset-management)
+  * [Adding additional fonts and icons](https://github.com/infinum/wp-boilerplate/wiki/Adding-additional-fonts)
+  * [Adding images](https://github.com/infinum/wp-boilerplate/wiki/Adding-images)
