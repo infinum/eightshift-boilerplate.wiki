@@ -13,6 +13,7 @@ The intended usage of this boilerplate is to introduce modern front-end developm
 ### Table of Contents
 
 * [Setup](https://github.com/infinum/wp-boilerplate/wiki/Setup)
+* [Development](https://github.com/infinum/wp-boilerplate/wiki/Development)
 * [Asset management]()
   * [Adding additional fonts]()
   * [Adding icons]()
