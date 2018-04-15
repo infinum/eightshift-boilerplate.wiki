@@ -46,3 +46,13 @@ $image_description = "{$blog_name} - {$blog_description}";
 or in your `scss` like
 
 ```scss
+.login h1 a { /* stylelint-disable-line selector-no-type */
+  background-image: url('/wp-content/themes/init_theme_name/skin/public/images/logo.svg');
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 80%;
+  width: 100%;
+  height: 37px;
+  margin: 0 auto 15px;
+}
+```
