@@ -1,0 +1,7 @@
+**TOC**
+
+* [Setup](https://github.com/infinum/wp-boilerplate/wiki/Setup)
+* [Development](https://github.com/infinum/wp-boilerplate/wiki/Development)
+* [Asset management](https://github.com/infinum/wp-boilerplate/wiki/Asset-management)
+  * [Adding additional fonts and icons](https://github.com/infinum/wp-boilerplate/wiki/Adding-additional-fonts)
+  * [Adding images](https://github.com/infinum/wp-boilerplate/wiki/Adding-images)
