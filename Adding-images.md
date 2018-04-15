@@ -29,18 +29,13 @@ Webpack will handle the rest.
 The use them in your code like
 
 ```php
-$header_logo_src = INF_IMAGE_URL . 'logo.svg';
-```
-
-or 
-
-```php
-$blog_name = get_bloginfo( 'name' );
+$header_logo_src  = INF_IMAGE_URL . 'logo.svg';
+$blog_name        = get_bloginfo( 'name' );
 $blog_description = get_bloginfo( 'description' );
 
 $image_description = "{$blog_name} - {$blog_description}";
 
-<img class="header__logo-img" src="<?php echo esc_url( INF_IMAGE_URL . 'logo.svg' ); ?>" title="<?php echo esc_attr( $image_description ); ?>" alt="<?php echo esc_attr( $image_description ); ?>" />
+<img class="header__logo-img" src="<?php echo esc_url( $header_logo_src ); ?>" title="<?php echo esc_attr( $image_description ); ?>" alt="<?php echo esc_attr( $image_description ); ?>" />
 ```
 
 or in your `scss` like
