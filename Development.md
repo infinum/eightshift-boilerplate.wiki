@@ -31,10 +31,32 @@ So that composer can create a class map that will be used for autoloading. The s
 
 Each folder constitutes a namespace, except template parts, page templates, languages and assets. Since WordPress is written procedurally, you cannot write everything in OOP. But the logic that we followed is that everyting related to the admin part of the theme should be in the `/admin` folder, everything that is related to the frontend is inside the `/theme` folder, and there are some general helpers inside `/helpers`folder that can help you while developing a theme.
 
-### Project config
+### Project config and environment variables
 
 When working on a client project we are always working with multiple environments - `development`, `staging`, `production` for instance. This is why we included a `wp-project-config.php` that will add some optimizations in the WordPress behavior. This can be modified to suit your needs.
 
 The global environment variable `INF_ENV` (which changes when you rename your theme), is used to specify which environment you are currently on. This variable is therefore added in your `wp-config.php` manually (`wp-config.php` is never committed since it can hold sensitive data - database name, username and password).
 
 Ideally, this information should never be hardcoded but added as a global environment variable (AWS has this ability on their EC2 instances - [read more](https://docs.aws.amazon.com/opsworks/latest/userguide/apps-environment-vars.html#apps-environment-vars-php)).
+
+If you run an Apache server, and your server configuration has `AllowOverrides` with `.htaccess`, you must enable `mod_env` in Apache to be able to set the global environment variables.
+
+Nginx doesn't manage your backend processes like Apache does, so it can't affect their environments. Instead, you should config either `php-fpm`, or `php-cgi`, relying what runs php on your server.
+
+**php-cgi**
+
+```
+...
+env[APP_ENV] = production
+...
+```
+
+**php-fpm**
+
+```
+location / {
+    ...
+    fastcgi_param APP_ENV production; 
+    ...
+}
+```
