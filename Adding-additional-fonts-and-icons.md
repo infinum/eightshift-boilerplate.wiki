@@ -49,3 +49,49 @@ const plugins = [
 Simple as that.
 
 **Note:** Font magician still doesn't support font variants (Latin-Ext, Cyrillic etc.), so if you need to use those, it's better to download those fonts and then just place them in the `/fonts` folder and include them rather than using google fonts or other foundries.
+
+### Google fonts & custom fonts?
+
+Another option that you can use is having google hosted font and a font that you included. The included font should be imported in the `fonts.js` the same way icons are (so that the fonts are included in the `public` folder when you run `run npm build`). 
+
+The only difference in the `postcss.config.js` is that you need to add `custom` imported font and specify the foundry to be `google` and `custom` like
+
+```js
+const publicFontsPath = `/wp-content/themes/${themeName}/skin/public/fonts`;
+
+const plugins = [
+  autoPrefixer,
+  postcssFontMagician({
+    custom: {
+      CustomFontName: {
+        variants: {
+          normal: {
+            400: {
+              url: {
+                eot: `${publicFontsPath}/CustomFontName.eot`,
+                svg: `${publicFontsPath}/CustomFontName.svg`,
+                ttf: `${publicFontsPath}/CustomFontName.ttf`,
+                woff: `${publicFontsPath}/CustomFontName.woff`,
+                woff2: `${publicFontsPath}/CustomFontName.woff2`,
+              },
+            },
+          },
+        },
+      },
+    },
+    hosted: [fontsPath],
+    variants: {
+      'Open Sans': {
+        400: [],
+        600: [],
+        700: [],
+        800: []
+      }
+    },
+    foundries: ['google', 'custom'],
+  }),
+  cssMqpacker,
+];
+```
+
+You can then use the custom font in your `.scss` files as `CustomFontName`.
