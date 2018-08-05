@@ -1,6 +1,8 @@
 ## Change editors permissions
 Or any other role.
 ```
+$this->loader->add_action( 'admin_init', $users, 'edit_editors_capabilities' );
+
 /**
   * Change editors permissions
   *
