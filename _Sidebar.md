@@ -7,3 +7,4 @@
   * [Adding Images](https://github.com/infinum/wp-boilerplate/wiki/Adding-images)
 * [Helpful Functions](https://github.com/infinum/wp-boilerplate/wiki/Helpful-functions)
   * [Admin Menus](https://github.com/infinum/wp-boilerplate/wiki/Admin-Menus)
+  * [Media](https://github.com/infinum/wp-boilerplate/wiki/Media)
