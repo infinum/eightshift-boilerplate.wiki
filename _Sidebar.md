@@ -9,3 +9,4 @@
   * [Admin Menus](https://github.com/infinum/wp-boilerplate/wiki/Admin-Menus)
   * [Media](https://github.com/infinum/wp-boilerplate/wiki/Media)
   * [Users](https://github.com/infinum/wp-boilerplate/wiki/Users)
+  * [Gallery](https://github.com/infinum/wp-boilerplate/wiki/Gallery)
