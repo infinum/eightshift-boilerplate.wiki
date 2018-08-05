@@ -1,4 +1,5 @@
-## 
+## Change editors permissions
+Or any other role.
 ```
 /**
   * Change editors permissions
