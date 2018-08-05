@@ -9,11 +9,3 @@ There are other added bonuses that you can explore by reading the readme of the 
 
 This is the in-depth documentation on how to run and modify the WordPress boilerplate code.
 The intended usage of this boilerplate is to introduce modern front-end development tools to WordPress.
-
-### Table of Contents
-
-* [Setup](https://github.com/infinum/wp-boilerplate/wiki/Setup)
-* [Development](https://github.com/infinum/wp-boilerplate/wiki/Development)
-* [Asset management](https://github.com/infinum/wp-boilerplate/wiki/Asset-management)
-  * [Adding additional fonts and icons](https://github.com/infinum/wp-boilerplate/wiki/Adding-additional-fonts-and-icons)
-  * [Adding images](https://github.com/infinum/wp-boilerplate/wiki/Adding-images)
