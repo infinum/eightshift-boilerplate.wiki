@@ -1,12 +1,12 @@
-# Remove plugin bloat
+## Remove plugin bloat
 Dequeue assets from plugins that unnecessarily load them on each page, even tho they are used only on one or two pages. (looking at you [Contact Form 7](https://wordpress.org/plugins/contact-form-7/)
 
-## Short version:
+### Short version:
 1. Create a new class with `dequeue_plugin_on()` function
 2. Create a new plugin specific function that wraps `dequeue_plugin_on()`
 3. Hook that plugin specific function to `wp_print_scripts` and `wp_print_styles` actions with >100 priority
 
-## Detailed version:
+### Detailed version:
 
 First you need a new `class` (goes into YOURTHEMENAME/admin) with a single function:
 
