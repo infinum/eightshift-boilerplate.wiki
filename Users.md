@@ -8,7 +8,8 @@ $this->loader->add_action( 'admin_init', $users, 'edit_editors_capabilities' );
   *
   * This method is also optional but requested frequently by clients
   * so we included it in. It will check if the editor role has the capabilities
-  * to edit theme options for Advance Custom Fields Plugin, and if it doesn't have it, it will add it.
+  * to edit theme options in Appearance submenus or custom theme options made with Advanced Custom Fields plugin, 
+  * and if it doesn't have it, it will add it.
   *
   * @since 1.0.0
   */
