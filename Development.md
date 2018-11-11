@@ -27,6 +27,16 @@ composer -o dump-autoload
 
 So that composer can create a class map that will be used for autoloading. The same applies if you create an interface or a trait.
 
+#### Adding paths to autoload
+If you want to add additional paths for the autoloading process (eg. another custom theme or a custom plugin) you must edit `composer.json` file and add new paths like so:
+```json
+  "autoload": {
+    "classmap": [
+      "wp-content/themes/hak-revija/"
+    ]
+  },
+```
+
 ### Regarding namespaces
 
 Each folder constitutes a namespace, except template parts, page templates, languages and assets. Since WordPress is written procedurally, you cannot write everything in OOP. But the logic that we followed is that everyting related to the admin part of the theme should be in the `/admin` folder, everything that is related to the frontend is inside the `/theme` folder, and there are some general helpers inside `/helpers`folder that can help you while developing a theme.
