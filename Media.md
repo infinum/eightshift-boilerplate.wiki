@@ -1,5 +1,5 @@
-## Wrap embead video
-with span to add responivnes to video via css.
+## Wrap embedded video
+with a span to give it responivnes via css.
 ```
 $this->loader->add_action( 'embed_oembed_html', $media, 'wrap_responsive_oembed_filter', 10, 4 );
 
