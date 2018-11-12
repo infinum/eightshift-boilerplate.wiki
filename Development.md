@@ -32,7 +32,8 @@ If you want to add additional paths for the autoloading process (eg. another cus
 ```json
   "autoload": {
     "classmap": [
-      "wp-content/themes/hak-revija/"
+      "wp-content/themes/custom-theme/",
+      "wp-content/plugins/custom-plugin/"
     ]
   },
 ```
