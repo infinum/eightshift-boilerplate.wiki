@@ -24,6 +24,6 @@ When your **Workspace root folder** is `public_html`
 "phpcs.composerJsonPath": "wp-content/themes/YOUR_THEME/composer.json"
 ```
 
-Note the `YOUR_THEME_FOLDER` on the last line, replace this with your actual folder name.
+Note the `YOUR_THEME` on the last line, replace this with your actual folder name.
 
 
