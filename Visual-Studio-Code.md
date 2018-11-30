@@ -19,8 +19,8 @@ When your **Workspace root folder** is `wp-content/themes/YOUR_THEME`
 When your **Workspace root folder** is `public_html`
 ```
 "phpcs.enable": true,
-"phpcs.autoConfigSearch": false,
 "phpcs.standard": "Infinum",
+"phpcs.autoConfigSearch": false,
 "phpcs.composerJsonPath": "wp-content/themes/YOUR_THEME/composer.json"
 ```
 
