@@ -17,7 +17,7 @@ Since the `index.js` in included in your `application.js` like
 import './images';
 ```
 
-Following the instructions [here](https://github.com/infinum/wp-boilerplate/tree/master/wp-content/themes/inf_theme/skin/assets/styles/components/icons/README:), add css classes to `_class-names.scss` and change for example `.icon--refresh:before` to `.icon--refresh::before`. Then, add variable names from `variables.scss` to `_variables.scss` and change double quotes to single quotes.
+Following the instructions [here](https://github.com/infinum/wp-boilerplate/tree/master/wp-content/themes/inf_theme/skin/assets/styles/components/icons/:), add css classes to `_class-names.scss` and change for example `.icon--refresh:before` to `.icon--refresh::before`. Then, add variable names from `variables.scss` to `_variables.scss` and change double quotes to single quotes.
 
 The fonts will be handled by the Webpack and you'll be able to use them in your `scss` files.
 
