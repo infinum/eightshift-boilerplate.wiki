@@ -3,6 +3,7 @@
 * [Setup](https://github.com/infinum/wp-boilerplate/wiki/Setup)
 * [Development](https://github.com/infinum/wp-boilerplate/wiki/Development)
   * [Visual Studio Code](https://github.com/infinum/wp-boilerplate/wiki/Visual-Studio-Code)
+  * [Sublime Text](https://github.com/infinum/wp-boilerplate/wiki/Sublime-Text)
 * [Asset Management](https://github.com/infinum/wp-boilerplate/wiki/Asset-management)
   * [Adding Additional Fonts and Icons](https://github.com/infinum/wp-boilerplate/wiki/Adding-additional-fonts-and-icons)
   * [Adding Images](https://github.com/infinum/wp-boilerplate/wiki/Adding-images)
