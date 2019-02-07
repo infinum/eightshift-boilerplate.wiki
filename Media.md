@@ -34,8 +34,11 @@ Make sure that `add_custom_image_sizes()` function is hooked in `includes/class-
 
 ## Image helper functions
 To securely get an image from a post or an array, utilize `get_post_image()` and `get_image_from_array()` functions. They are located in `Images` class inside the `theme/utils/class-images.php`
+
 Function `get_post_image` takes 3 arguments: valid image size, optional ID of the post and optional fallback image in case intended image cannot be found.
+
 Function `get_image_from_array` takes 2 arguments: valid image size, image array.
+
 Example of usage of these functions:
 ```
 use Inf_Theme\Theme\Utils\Images;
