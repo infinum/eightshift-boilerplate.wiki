@@ -38,7 +38,7 @@ Function `get_post_image` takes 3 arguments: valid image size, optional ID of th
 Function `get_image_from_array` takes 2 arguments: valid image size, image array.
 Example of usage of these functions:
 ```
-use Vcfa\Theme\Utils\Images;
+use Inf_Theme\Theme\Utils\Images;
 
 $current_post_image = Images::get_post_image( 'thumbnail' );
 $specific_post_image = Images::get_post_image( 'medium', $post->ID, $fallback_image );
