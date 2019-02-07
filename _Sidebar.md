@@ -12,3 +12,4 @@
   * [Media](https://github.com/infinum/wp-boilerplate/wiki/Media)
   * [Users](https://github.com/infinum/wp-boilerplate/wiki/Users)
   * [Gallery](https://github.com/infinum/wp-boilerplate/wiki/Gallery)
+  * [Content](https://github.com/infinum/wp-boilerplate/wiki/Content)
