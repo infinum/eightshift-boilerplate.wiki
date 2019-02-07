@@ -18,7 +18,7 @@ public function wrap_responsive_oembed_filter( $html ) {
 
 ## Add new image size
 WordPress will resize every uploaded image to its default sizes, and any additional size that is registered.
-Define your image sizes in `admin/class-media.php`
+Define your image size name, width, height and set if an image will be cropped to specified dimensions in `admin/class-media.php`
 ```
   /**
    * Create new image sizes
@@ -31,3 +31,17 @@ Define your image sizes in `admin/class-media.php`
   }
 ```
 Make sure that `add_custom_image_sizes()` function is hooked in `includes/class-main.php`
+
+## Image helper functions
+To securely get an image from a post or an array, utilize `get_post_image()` and `get_image_from_array()` functions. They are located in `Images` class inside the `theme/utils/class-images.php`
+Function `get_post_image` takes 3 arguments: valid image size, optional ID of the post and optional fallback image in case intended image cannot be found.
+Function `get_image_from_array` takes 2 arguments: valid image size, image array.
+Example of usage of these functions:
+```
+use Vcfa\Theme\Utils\Images;
+
+$current_post_image = Images::get_post_image( 'thumbnail' );
+$specific_post_image = Images::get_post_image( 'medium', $post->ID, $fallback_image );
+$image_from_array = Images::get_image_from_array( 'large', $array );
+```
+
