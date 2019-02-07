@@ -95,3 +95,6 @@ const plugins = [
 ```
 
 You can then use the custom font in your `.scss` files as `CustomFontName`.
+
+#### Note.
+Font stretch variations (eg. condensed or wide) need to be added as a separate font with their own font style (eg. normal or italic) and their own font weight (400, 700 etc.)
