@@ -30,5 +30,7 @@ Retrieving the static image inside the `.php` template
 use Inf_Theme\Helpers\General_Helper;
 
 $logo = General_Helper::get_manifest_assets_data( 'images/logo.svg' );
+
+<img src="<?php echo esc_url( $logo_img ); ?>"/>
 ```
 
