@@ -16,7 +16,7 @@ Script will prompt you for theme name and local development url (used for Browse
 
 ![](https://raw.githubusercontent.com/infinum/eightshift-frontend-libs/develop/package/setup.gif)
 
-After the script is finished, you can activate the plugin through WP Admin Dashboard. 
+After the script is finished, you can activate the theme through WP Admin Dashboard. 
 
 To start developing run this command from projects root folder:
 ```
