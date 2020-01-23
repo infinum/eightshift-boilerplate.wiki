@@ -1,3 +1,22 @@
+Let's create a new project! Follow [this link](https://github.com/infinum/eightshift-boilerplate/wiki) to see how it is done.
+
+Navigate to your WordPress theme/plugin folder and run the following command:
+
+```
+npx create-wp-project
+```
+
+Script will prompt you for theme name and local development url (used for BrowserSync) and install a new theme:
+
+![](https://raw.githubusercontent.com/infinum/eightshift-frontend-libs/develop/package/setup.gif)
+
+After the script is finished, you can activate the project through WP Admin Dashboard. 
+
+To start developing run this command from projects root folder:
+```
+npm start
+```
+
 Welcome to the WordPress Boilerplate by Infinum wiki!
 
 The Infinum's WordPress Boilerplate is an easy way to kickstart your WordPress development using modern programming practices. WordPress Boilerplate is imagined as a barebones theme and is heavily developer oriented.
