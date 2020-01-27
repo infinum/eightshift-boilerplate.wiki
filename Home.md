@@ -1,2 +1,2 @@
-## :mortar_board: Documentaiton
+## :mortar_board: Documentation
 **For more documentation details follow [this link](https://infinum.github.io/eightshift-docs).**
